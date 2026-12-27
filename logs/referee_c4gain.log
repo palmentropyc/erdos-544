@@ -1,0 +1,8 @@
+t 1 C4 gain 4 violation None
+t 1 X1 gain 4 violation None
+t 2 C4 gain 8 violation None
+t 2 X1 gain 8 violation None
+t 3 C4 gain 13 violation None
+t 3 X1 gain 13 violation None
+t 4 C4 gain 18 violation None
+t 4 X1 gain 18 violation None

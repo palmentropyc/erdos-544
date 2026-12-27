@@ -1,0 +1,7 @@
+r34_8.g6 3 graphs on 8 vertices, triangle-free, alpha <= 3
+r35_12.g6 12 graphs on 12 vertices, triangle-free, alpha <= 4
+r36_17.g6 7 graphs on 17 vertices, triangle-free, alpha <= 5
+r37_22.g6 191 graphs on 22 vertices, triangle-free, alpha <= 6
+r36_16.g6.gz 2576 graphs on 16 vertices, triangle-free, alpha <= 5
+host: second graph of r34_8.g6, alpha = 3, edges 10
+r38_27.g6.gz 477142 graphs, SHA-256 as recorded

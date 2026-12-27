@@ -1,0 +1,25 @@
+traces<= 2  X: 2 vertices, edges []  unlabelled 2  |Y|=6  UNSAT DRAT verified
+traces<= 2  X: 2 vertices, edges [(0, 1)]  unlabelled 2  |Y|=6  UNSAT DRAT verified
+traces<= 2  X: 3 vertices, edges []  unlabelled 1  |Y|=7  UNSAT DRAT verified
+traces<= 2  X: 3 vertices, edges [(0, 1)]  unlabelled 1  |Y|=7  UNSAT DRAT verified
+traces<= 2  X: 3 vertices, edges [(0, 1), (0, 2)]  unlabelled 1  |Y|=7  UNSAT DRAT verified
+traces<= 2  X: 4 vertices, edges []  unlabelled 0  |Y|=8  UNSAT DRAT verified
+traces<= 2  X: 4 vertices, edges [(0, 1)]  unlabelled 0  |Y|=8  UNSAT DRAT verified
+traces<= 2  X: 4 vertices, edges [(0, 1), (0, 2)]  unlabelled 0  |Y|=8  UNSAT DRAT verified
+traces<= 2  X: 4 vertices, edges [(0, 1), (2, 3)]  unlabelled 0  |Y|=8  UNSAT DRAT verified
+traces<= 2  X: 4 vertices, edges [(0, 1), (0, 2), (0, 3)]  unlabelled 0  |Y|=8  UNSAT DRAT verified
+traces<= 2  X: 4 vertices, edges [(0, 1), (0, 2), (1, 3)]  unlabelled 0  |Y|=8  UNSAT DRAT verified
+traces<= 2  X: 4 vertices, edges [(0, 1), (0, 2), (1, 3), (2, 3)]  unlabelled 0  |Y|=8  SAT 
+traces<= 4  X: 2 vertices, edges []  unlabelled 2  |Y|=6  UNSAT DRAT verified
+traces<= 4  X: 2 vertices, edges [(0, 1)]  unlabelled 2  |Y|=6  UNSAT DRAT verified
+traces<= 4  X: 3 vertices, edges []  unlabelled 1  |Y|=7  UNSAT DRAT verified
+traces<= 4  X: 3 vertices, edges [(0, 1)]  unlabelled 1  |Y|=7  UNSAT DRAT verified
+traces<= 4  X: 3 vertices, edges [(0, 1), (0, 2)]  unlabelled 1  |Y|=7  UNSAT DRAT verified
+traces<= 4  X: 4 vertices, edges []  unlabelled 0  |Y|=8  UNSAT DRAT verified
+traces<= 4  X: 4 vertices, edges [(0, 1)]  unlabelled 0  |Y|=8  UNSAT DRAT verified
+traces<= 4  X: 4 vertices, edges [(0, 1), (0, 2)]  unlabelled 0  |Y|=8  UNSAT DRAT verified
+traces<= 4  X: 4 vertices, edges [(0, 1), (2, 3)]  unlabelled 0  |Y|=8  UNSAT DRAT verified
+traces<= 4  X: 4 vertices, edges [(0, 1), (0, 2), (0, 3)]  unlabelled 0  |Y|=8  UNSAT DRAT verified
+traces<= 4  X: 4 vertices, edges [(0, 1), (0, 2), (1, 3)]  unlabelled 0  |Y|=8  UNSAT DRAT verified
+traces<= 4  X: 4 vertices, edges [(0, 1), (0, 2), (1, 3), (2, 3)]  unlabelled 0  |Y|=8  SAT 
+feasible: [(2, 4, ((0, 1), (0, 2), (1, 3), (2, 3)), 0), (4, 4, ((0, 1), (0, 2), (1, 3), (2, 3)), 0)]

@@ -1,0 +1,14 @@
+X: 2 vertices, edges []  unlabelled 2  solutions 0  nodes 63
+X: 2 vertices, edges [(0, 1)]  unlabelled 2  solutions 0  nodes 17
+X: 3 vertices, edges []  unlabelled 1  solutions 0  nodes 874
+X: 3 vertices, edges [(0, 1)]  unlabelled 1  solutions 0  nodes 372
+X: 3 vertices, edges [(0, 1), (0, 2)]  unlabelled 1  solutions 0  nodes 234
+X: 4 vertices, edges []  unlabelled 0  solutions 0  nodes 5858
+X: 4 vertices, edges [(0, 1)]  unlabelled 0  solutions 0  nodes 2898
+X: 4 vertices, edges [(0, 1), (0, 2)]  unlabelled 0  solutions 0  nodes 1719
+X: 4 vertices, edges [(0, 1), (2, 3)]  unlabelled 0  solutions 0  nodes 2326
+X: 4 vertices, edges [(0, 1), (0, 2), (0, 3)]  unlabelled 0  solutions 0  nodes 1022
+X: 4 vertices, edges [(0, 1), (0, 2), (1, 3)]  unlabelled 0  solutions 0  nodes 971
+X: 4 vertices, edges [(0, 1), (0, 2), (1, 3), (2, 3)]  unlabelled 0  solutions 64  nodes 1323
+   example: labels [0, 0, 1, 1, 2, 2, 3, 3] edges [(2, 0), (3, 1), (4, 0), (4, 1), (5, 1), (5, 2), (6, 0), (6, 3), (6, 5), (7, 2), (7, 3), (7, 4)] attached pairs [[], [(0, 3)], [], [(1, 2)], [(1, 2)], [(1, 2)], [(0, 3)], [(0, 3)]]
+only the 4-cycle, every vertex doubled, no unlabelled vertex

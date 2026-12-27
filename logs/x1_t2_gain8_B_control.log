@@ -1,0 +1,3 @@
+host traces 20 8 2
+rule found in graph 480
+B: t=2 graphs 43 candidates 280 rules 26 refuted 254

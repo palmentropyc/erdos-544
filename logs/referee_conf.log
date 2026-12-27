@@ -1,0 +1,14 @@
+v0 0 edges [] solutions 0 classes 0
+v0 0 edges [(0, 1)] solutions 0 classes 0
+v0 0 edges [(0, 1), (0, 2)] solutions 0 classes 0
+v0 0 edges [(0, 1), (0, 2), (0, 3)] solutions 0 classes 0
+v0 0 edges [(0, 3), (1, 2)] solutions 0 classes 0
+v0 0 edges [(0, 1), (0, 3), (1, 2)] solutions 0 classes 0
+v0 0 edges [(0, 2), (0, 3), (1, 2), (1, 3)] solutions 64 classes 1
+  Wagner? True
+v0 1 edges [] solutions 0 classes 0
+v0 1 edges [(0, 1)] solutions 0 classes 0
+v0 1 edges [(0, 1), (0, 2)] solutions 0 classes 0
+v0 2 edges [] solutions 0 classes 0
+v0 2 edges [(0, 1)] solutions 0 classes 0
+configurations 12

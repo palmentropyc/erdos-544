@@ -1,0 +1,14 @@
+host 8 vertices, traces of the outside vertices: 20 2 8
+RULE in catalogue graph 480, Y = all but 6 1 7
+  Phi(1) = 2 8 14
+  Phi(2) = 9 15
+  Phi(4) = 3 10 12
+  Phi(5) = 2 8 12 14
+  Phi(8) = 5 11 13
+  Phi(10) = 5 9 13 15
+  Phi(16) = 0 4
+  Phi(18) = 0 4 9 15
+  Phi(20) = 0 4 10 12
+  Phi(24) = 0 5 11 13
+  Phi(26) = 0 5 9 13 15
+t=2 graphs 43 candidates 280 rules 26 refuted 254
