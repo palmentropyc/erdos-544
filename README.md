@@ -5,7 +5,7 @@ pattern of a critical graph by a larger graph. Some of these rules work in every
 Θ(t²/log t) in general, exactly 4 for t = 1, and exactly 8, 13, 18 for t = 2, 3, 4 with the pattern "4-cycle plus pendant vertex" (9, 14, 19 was a question left open in a previous submission).
 
 * `PROOF.md`: statements, sources, proofs, what is computational, limits. `NOTES.md`: searches for earlier work, failed attempts, doubts.
-* `run_all.sh`: reproduces the computations (tools in its header; about two minutes; the case t = 4 of Theorem 4 is taken from the stored logs unless `FULL=1`, about 2 hours of CPU time).
+* `run_all.sh`: reproduces the computations (tools in its header; about two minutes; the case t = 4 of Theorem 4 is taken from the stored logs unless `FULL=1`). The case t = 4 took about 2 hours of CPU time on the author's computer; on the computer of a reviewer (erdosproblemaday.com, 27 December 2026) one third of it did not finish in about 100 minutes of CPU time, so allow several times more. It can be split into independent parts: `build/x1_a data/r34_8.g6 1 4 build/r38_27.g6 I M` treats the graphs of part I (from 0 to M-1) of M parts, and `JOBS=M FULL=1` runs M parts at the same time.
 * `code/`: `rules.py`, `c4_rules.py` (rules and controls), `step1_*.py` (Theorem 2), `x1_a.cpp`, `x1_b.cpp`, `catalogue.py`, `totals.py` (Theorem 4). `certificates/`: CNF files and DRAT proofs (the run writes them again and checks the new ones). `logs/`: our outputs.
 * `independent/`: programs written by a separate referee agent, another instance of Claude; the header of each file says what was changed afterwards.
 
